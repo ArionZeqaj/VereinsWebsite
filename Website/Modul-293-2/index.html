@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html data-lt-installed="true">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>W3.CSS Template</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/w3.css">
+    <link rel="stylesheet" href="./css/w3-theme-black.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./css/w3-theme-yellow.css">
+    <link rel="stylesheet" href="./css/custom.css">
+
+
+</head>
+
+<body id="myPage">
+
+    <!-- Sidebar on click -->
+    <nav class="w3-sidebar w3-bar-block w3-white w3-card w3-animate-left w3-xxlarge" style="display:none;z-index:2" id="mySidebar">
+        <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-display-topright w3-text-teal">Close
+    <i class="fa fa-remove"></i>
+  </a>
+        <a href="./index.html#" class="w3-bar-item w3-button">Link 1</a>
+        <a href="./index.html#" class="w3-bar-item w3-button">Link 2</a>
+        <a href="./index.html#" class="w3-bar-item w3-button">Link 3</a>
+        <a href="./index.html#" class="w3-bar-item w3-button">Link 4</a>
+        <a href="./index.html#" class="w3-bar-item w3-button">Link 5</a>
+    </nav>
+
+    <!-- Navbar -->
+    <div class="w3-top">
+        <div class="w3-bar w3-theme-d2 w3-left-align">
+            <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white w3-theme-d2" href="javascript:void(0);" onclick="openNav()"><i class="fa fa-bars"></i></a>
+            <a href="./index.html#" class="w3-bar-item w3-button w3-teal"><i class="fa fa-home w3-margin-right"></i>Logo</a>
+            <a href="./index.html#team" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Team</a>
+            <a href="./index.html#work" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Work</a>
+            <a href="./index.html#pricing" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Price</a>
+            <a href="./index.html#contact" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Contact</a>
+            <div class="w3-dropdown-hover w3-hide-small">
+                <button class="w3-button" title="Notifications">Dropdown <i class="fa fa-caret-down"></i></button>
+                <div class="w3-dropdown-content w3-card-4 w3-bar-block">
+                    <a href="./index.html#" class="w3-bar-item w3-button">Link</a>
+                    <a href="./index.html#" class="w3-bar-item w3-button">Link</a>
+                    <a href="./index.html#" class="w3-bar-item w3-button">Link</a>
+                </div>
+            </div>
+            <a href="./index.htm#" class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-teal" title="Search"><i class="fa fa-search"></i></a>
+        </div>
+
+        <!-- Navbar on small screens -->
+        <div id="navDemo" class="w3-bar-block w3-theme-d2 w3-hide w3-hide-large w3-hide-medium">
+            <a href="./index.html#team" class="w3-bar-item w3-button">Team</a>
+            <a href="./index.html#work" class="w3-bar-item w3-button">Work</a>
+            <a href="./index.html#pricing" class="w3-bar-item w3-button">Price</a>
+            <a href="./index.html#contact" class="w3-bar-item w3-button">Contact</a>
+            <a href="./index.html#" class="w3-bar-item w3-button">Search</a>
+        </div>
+    </div>
+
+    <!-- Image Header -->
+    <div class="w3-display-container w3-animate-opacity">
+        <img src="./bilder/logo.jpg" alt="boat" style="width:100%;min-height:350px;max-height:600px;">
+        <div class="w3-container w3-display-bottomleft w3-margin-bottom">
+        </div>
+    </div>
+
+
+    <!-- Team Container -->
+    <div class="w3-container w3-padding-64 w3-center" id="team">
+        <h2>Team B-Junioren</h2>
+        <p>Technischer Leiter - Trainer:</p>
+
+        <div class="w3-row"><br>
+
+            <div class="w3-quarter">
+                <img src="./bilder/Trainer.png" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
+                <h3>Andreas Jost</h3>
+                <p>Technischer Leiter C-A Junioren</p>
+            </div>
+
+            <div class="w3-quarter">
+                <img src="./bilder/Trainer.png" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
+                <h3>Shkelqim Haziri</h3>
+                <p>Haupttrainer B-Junioren</p>
+            </div>
+
+            <div class="w3-quarter">
+                <img src="./bilder/Trainer.png" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
+                <h3>Tim Rohrbach</h3>
+                <p>2.Trainer B-Junioren</p>
+            </div>
+
+            <div class="w3-quarter">
+                <img src="./bilder/Trainer.png" alt="Boss" style="width:45%" class="w3-circle w3-hover-opacity">
+                <h3>Florian Meyer</h3>
+                <p>3.Trainer B-Junioren</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Work Row -->
+    <div class="w3-row-padding w3-padding-64 w3-theme-l1" id="work">
+
+        <div class="w3-quarter">
+            <h2>Unsere Ziele</h2>
+            <p>Unsere vorausichtlichen Ziele sind, die B-Junioren in die nächst obere Liga zu bringen. Durch die neuen Trainer wollen wir dies beschleunigen indem wir neue Taktiken ins Team bringen und durch härteres Training die Ziele erreichen. Wir wollen auch aus den Spielern bessere Disziplinierte Spieler machen damit sie auch in der Zukunft für die Höheren Mannschaften bessere Voraussichten haben  </p>
+        </div>
+
+        <div class="w3-quarter">
+            <div class="w3-card w3-white">
+                <img src="./bilder/stadion.jpg" alt="Snow" style="width:100%">
+                <div class="w3-container">
+                    <h3>Rankmatt</h3>
+                    <h4>Sportplatz</h4>
+                    <p>Kapazität 1680 Zuschauer</p>
+                    <p>Untergrund Kunstrassen</p>
+                    <p></p>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w3-quarter">
+            <div class="w3-card w3-white">
+                <img src="./bilder/Tabelle1.png" alt="Lights" style="width:100%">
+                <div class="w3-container">
+                    <h3>Liga Tabelle</h3>
+                    <h4>1. Stärkeklasse</h4>
+                    <p>Langenthal </p>
+                    <p>6. PLatz</p>
+                    <p>11 Punkte</p>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w3-quarter">
+            <div class="w3-card w3-white">
+                <img src="./bilder/B-Junioren.jpeg" alt="Mountains" style="width:100%">
+                <div class="w3-container">
+                    <h3>Mannschaftsfoto</h3>
+                    <h4>B-Junioren</h4>
+                    <p>24 Spieler</p>
+                    <p>15-18 Jahre</p>
+                    <p></p>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+        <div class="w3-bar w3-blue">
+            <button class="w3-bar-item w3-button" onclick="openCity('London')">B-Junioren</button>
+            <button class="w3-bar-item w3-button" onclick="openCity('Paris')">2. Mannschaften</button>
+            <button class="w3-bar-item w3-button" onclick="openCity('Tokyo')">1. Mannschaft</button>
+          </div>
+          
+          <div id="London" class="w3-container city">
+            <h2>B-Junioren</h2>
+            <p>Bei denn B-Juniorern kann man bis zu dem 18 Lebensjahr mitspielen.</p>
+          </div>
+          
+          <div id="Paris" class="w3-container city" style="display:none">
+            <h2>2. Mannschaft</h2>
+            <p>Die 2. Mannschaft ist in der 3. Liga.</p> 
+          </div>
+          
+          <div id="Tokyo" class="w3-container city" style="display:none">
+            <h2>1. Mannschaft </h2>
+            <p>Die 1. Mannschaft ist in der 1. Liga.</p>
+          </div>
+    </div>
+
+    <!-- Container -->
+    <div class="w3-container" style="position:relative">
+        <a onclick="w3_open()" class="w3-button w3-xlarge w3-circle w3-teal" style="position:absolute;top:-28px;right:24px">+</a>
+    </div>
+
+    <video width="100%" controls>
+        <source src="video/videofussball.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+      </video>
+
+    <!-- Pricing Row -->
+    <div class="w3-row-padding w3-center w3-padding-64" id="pricing">
+        <h2>ANGEBOTE</h2>
+        <p>Wähle ein Angebot fürs Probetraining.</p><br>
+        <div class="w3-third w3-margin-bottom">
+            <ul class="w3-ul w3-border w3-hover-shadow">
+                <li class="w3-theme">
+                    <p class="w3-xlarge">B-Juniore</p>
+                </li>
+                <li class="w3-padding-16"><b>3/7</b> Trainingstage</li>
+                <li class="w3-padding-16"><b>90min</b> Trainingzeit</li>
+                <li class="w3-padding-16"><b>1/7</b> Match</li>
+                <li class="w3-padding-16"><b></b> </li>
+                <li class="w3-padding-16">
+                    <h2 class="w3-wide"><i class="fa fa-usd"></i> 360</h2>
+                    <span class="w3-opacity">pro Jahr</span>
+                </li>
+                <li class="w3-theme-l5 w3-padding-24">
+                    <button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> Melde dich an</button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="w3-third w3-margin-bottom">
+            <ul class="w3-ul w3-border w3-hover-shadow">
+                <li class="w3-theme-l2">
+                    <p class="w3-xlarge">2. Mannschaft</p>
+                </li>
+                <li class="w3-padding-16"><b>4/7</b> Trainingstage</li>
+                <li class="w3-padding-16"><b>90min</b> Trainingszeit</li>
+                <li class="w3-padding-16"><b>1/7</b> Match</li>
+                <li class="w3-padding-16"><b></b> </li>
+                <li class="w3-padding-16">
+                    <h2 class="w3-wide"><i class="fa fa-usd"></i> 460</h2>
+                    <span class="w3-opacity">pro Monath</span>
+                </li>
+                <li class="w3-theme-l5 w3-padding-24">
+                    <button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> Melde dich an</button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="w3-third w3-margin-bottom">
+            <ul class="w3-ul w3-border w3-hover-shadow">
+                <li class="w3-theme">
+                    <p class="w3-xlarge">1. Mannschaft</p>
+                </li>
+                <li class="w3-padding-16"><b>5/7</b> Trainingstage</li>
+                <li class="w3-padding-16"><b>90min</b> Trainingszeiten</li>
+                <li class="w3-padding-16"><b>1/7</b> Match</li>
+                <li class="w3-padding-16"><b></b> </li>
+                <li class="w3-padding-16">
+                    <h2 class="w3-wide"><i class="fa fa-usd"></i> 560</h2>
+                    <span class="w3-opacity">pro Monat</span>
+                </li>
+                <li class="w3-theme-l5 w3-padding-24">
+                    <button class="w3-button w3-teal w3-padding-large"><i class="fa fa-check"></i> Melde dich an</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contact Container -->
+    <div class="w3-container w3-padding-64 w3-theme-l5" id="contact">
+        <div class="w3-row">
+            <div class="w3-col m5">
+                <div class="w3-padding-16"><span class="w3-xlarge w3-border-teal w3-bottombar">Kontaktiere uns</span></div>
+                <h3>Addresse</h3>
+                <p>Werde auch du ein Fussballer.</p>
+                <p><i class="fa fa-map-marker w3-text-teal w3-xlarge"></i>&nbsp;&nbsp;Langenthal, 4900, Bern</p>
+                <p><i class="fa fa-phone w3-text-teal w3-xlarge"></i>&nbsp;&nbsp;...</p>
+                <p><i class="fa fa-envelope-o w3-text-teal w3-xlarge"></i>&nbsp;&nbsp;info@fclangenthal.ch</p>
+            </div>
+            <div class="w3-col m7">
+                <form class="w3-container w3-card-4 w3-padding-16 w3-white" action="https://www.w3schools.com/action_page.php" target="_blank">
+                    <div class="w3-section">
+                        <label>Name</label>
+                        <input class="w3-input" type="text" name="Name" required="">
+                    </div>
+                    <div class="w3-section">
+                        <label>Email</label>
+                        <input class="w3-input" type="text" name="Email" required="">
+                    </div>
+                    <div class="w3-section">
+                        <label>Message</label>
+                        <input class="w3-input" type="text" name="Message" required="">
+                    </div>
+                    <input class="w3-check" type="checkbox" checked="" name="Like">
+                    <label>Ich mag das!</label>
+                    <button type="submit" class="w3-button w3-right w3-theme">Absenden</button>
+                </form>
+            </div>
+        </div>
+        <button onclick="document.getElementById(&#39;id01&#39;).style.display=&#39;block&#39;" class="w3-button w3-xlarge w3-theme w3-hover-teal" title="Go To W3.CSS">Modal</button>
+        <div id="id01" class="w3-modal">
+            <div class="w3-modal-content w3-card-4 w3-animate-top">
+                <header class="w3-container w3-teal w3-display-container">
+                    <span onclick="document.getElementById(&#39;id01&#39;).style.display=&#39;none&#39;" class="w3-button w3-teal w3-display-topright"><i class="fa fa-remove"></i></span>
+                    <h4>Hier befindet sich das Modal</h4>
+                    <h5>Wie gehts <i class="fa fa-smile-o"></i></h5>
+                </header>
+                <div class="w3-container">
+                    <p>Hallo Sportsfreund</p>
+                    <p>Gehen sie auf die Seite: <a class="w3-text-teal" href="https://www.w3schools.com/w3css/default.asp">W3.CSS Tutorial</a> to learn more!</p>
+                </div>
+                <footer class="w3-container w3-teal">
+                    <p>Modal footer</p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image of location/map -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1354.9649130095627!2d7.791280730545491!3d47.217955357289824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47902a4eb77606cf%3A0x760a6c5b13ac4261!2sFussballplatz%20Rankmatte!5e0!3m2!1sde!2sch!4v1729078094943!5m2!1sde!2sch" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-32 w3-theme-d1 w3-center">
+        <h4>Follow Us</h4>
+        <a class="w3-button w3-large facebook" href="javascript:void(0)" title="Facebook"><i class="fa fa-facebook"></i></a>
+        <a class="w3-button w3-large twitter" href="javascript:void(0)" title="Twitter"><i class="fa fa-twitter"></i></a>
+        <a class="w3-button w3-large youtube" href="javascript:void(0)" title="Google +"><i class="fa fa-youtube"></i></a>
+        <a class="w3-button w3-large instagram" href="javascript:void(0)" title="Google +"><i class="fa fa-instagram"></i></a>
+        <a class="w3-button w3-large linkedin w3-hide-small" href="javascript:void(0)" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+
+        <div style="position:relative;bottom:100px;z-index:1;" class="w3-tooltip w3-right">
+            <span class="w3-text w3-padding w3-teal w3-hide-small">Go To Top</span>
+            <a class="w3-button w3-theme" href="./index.html#"><span class="w3-xlarge">
+    <i class="fa fa-chevron-circle-up"></i></span></a>
+        </div>
+    </footer>
+
+    <script>
+        // Script for side navigation
+        function w3_open() {
+            var x = document.getElementById("mySidebar");
+            x.style.width = "300px";
+            x.style.paddingTop = "10%";
+            x.style.display = "block";
+        }
+
+        function openCity(cityName) {
+  var i;
+  var x = document.getElementsByClassName("city");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  document.getElementById(cityName).style.display = "block";
+}
+
+        // Close side navigation
+        function w3_close() {
+            document.getElementById("mySidebar").style.display = "none";
+        }
+
+        // Used to toggle the menu on smaller screens when clicking on the menu button
+        function openNav() {
+            var x = document.getElementById("navDemo");
+            if (x.className.indexOf("w3-show") == -1) {
+                x.className += " w3-show";
+            } else {
+                x.className = x.className.replace(" w3-show", "");
+            }
+        }
+    </script>
+
+
+    <span style="border-radius: 10px !important; text-indent: 12px !important; width: auto !important; height: 20px !important; padding: 0px 8px !important; text-align: center !important; vertical-align: middle !important; font: bold 11px / 20px &quot;Helvetica Neue&quot;, Helvetica, sans-serif !important; color: rgb(255, 255, 255) !important; background: url(&quot;data:image/svg+xml;base64,PHN2ZyBpZD0ic291cmNlIiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCAxMiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjYiIGZpbGw9IiNFNjAwMjMiPjwvY2lyY2xlPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAgNkMwIDguNTYxNSAxLjYwNTUgMTAuNzQ4NSAzLjg2NSAxMS42MDlDMy44MSAxMS4xNDA1IDMuNzUxNSAxMC4zNjggMy44Nzc1IDkuODI2QzMuOTg2IDkuMzYgNC41NzggNi44NTcgNC41NzggNi44NTdDNC41NzggNi44NTcgNC4zOTk1IDYuNDk5NSA0LjM5OTUgNS45N0M0LjM5OTUgNS4xNCA0Ljg4MDUgNC41MiA1LjQ4IDQuNTJDNS45OSA0LjUyIDYuMjM2IDQuOTAyNSA2LjIzNiA1LjM2MUM2LjIzNiA1Ljg3MzUgNS45MDk1IDYuNjM5NSA1Ljc0MSA3LjM1QzUuNjAwNSA3Ljk0NDUgNi4wMzk1IDguNDI5NSA2LjYyNTUgOC40Mjk1QzcuNjg3IDguNDI5NSA4LjUwMzUgNy4zMSA4LjUwMzUgNS42OTRDOC41MDM1IDQuMjYzNSA3LjQ3NTUgMy4yNjQgNi4wMDggMy4yNjRDNC4zMDkgMy4yNjQgMy4zMTE1IDQuNTM4NSAzLjMxMTUgNS44NTZDMy4zMTE1IDYuMzY5NSAzLjUwOSA2LjkxOTUgMy43NTYgNy4yMTlDMy44MDQ1IDcuMjc4NSAzLjgxMiA3LjMzIDMuNzk3NSA3LjM5MDVDMy43NTIgNy41Nzk1IDMuNjUxIDcuOTg1IDMuNjMxNSA4LjA2OEMzLjYwNSA4LjE3NyAzLjU0NSA4LjIwMDUgMy40MzE1IDguMTQ3NUMyLjY4NTUgNy44MDA1IDIuMjE5NSA2LjcxIDIuMjE5NSA1LjgzNEMyLjIxOTUgMy45NDk1IDMuNTg4IDIuMjE5NSA2LjE2NTUgMi4yMTk1QzguMjM3NSAyLjIxOTUgOS44NDggMy42OTYgOS44NDggNS42NjlDOS44NDggNy43Mjc1IDguNTUwNSA5LjM4NDUgNi43NDg1IDkuMzg0NUM2LjE0MyA5LjM4NDUgNS41NzQ1IDkuMDY5NSA1LjM3OTUgOC42OThDNS4zNzk1IDguNjk4IDUuMDggOS44MzkgNS4wMDc1IDEwLjExOEM0Ljg2NjUgMTAuNjYgNC40NzU1IDExLjM0NiA0LjIzMyAxMS43MzU1QzQuNzkyIDExLjkwNzUgNS4zODUgMTIgNiAxMkM5LjMxMzUgMTIgMTIgOS4zMTM1IDEyIDZDMTIgMi42ODY1IDkuMzEzNSAwIDYgMEMyLjY4NjUgMCAwIDIuNjg2NSAwIDZaIiBmaWxsPSJ3aGl0ZSI+PC9wYXRoPgo8L3N2Zz4=&quot;) 4px 50% / 12px 12px no-repeat rgb(230, 0, 35) !important; position: absolute !important; opacity: 1 !important; z-index: 8675309 !important; display: none; cursor: pointer !important; border: none !important; -webkit-font-smoothing: antialiased !important; top: 10px; left: 10px;">Merken</span>
+    <span style="border-radius: 12px; width: 24px !important; height: 24px !important; background: url(&quot;data:image/svg+xml;base64,PHN2ZyBpZD0ic291cmNlIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZpZXdCb3g9IjAgMCAyMiAyMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iMTEiIGZpbGw9ImJsYWNrIiBmaWxsLW9wYWNpdHk9IjAuOCI+PC9jaXJjbGU+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMTUuMDgzNCA0LjU4MzMzSDEzLjMzMzRWNS43NDk5OUgxNS4wODM0QzE1LjcyNjggNS43NDk5OSAxNi4yNSA2LjI3MzI0IDE2LjI1IDYuOTE2NjZWOC42NjY2NkgxNy40MTY3VjYuOTE2NjZDMTcuNDE2NyA1LjYyOTgzIDE2LjM3MDIgNC41ODMzMyAxNS4wODM0IDQuNTgzMzNaTTE2LjI1IDE1LjA4MzNDMTYuMjUgMTUuNzI2NyAxNS43MjY4IDE2LjI1IDE1LjA4MzQgMTYuMjVIMTMuMzMzNFYxNy40MTY3SDE1LjA4MzRDMTYuMzcwMiAxNy40MTY3IDE3LjQxNjcgMTYuMzcwMiAxNy40MTY3IDE1LjA4MzNWMTMuMzMzM0gxNi4yNVYxNS4wODMzWk01Ljc1MDA0IDE1LjA4MzNWMTMuMzMzM0g0LjU4MzM3VjE1LjA4MzNDNC41ODMzNyAxNi4zNzAyIDUuNjI5ODcgMTcuNDE2NyA2LjkxNjcxIDE3LjQxNjdIOC42NjY3MVYxNi4yNUg2LjkxNjcxQzYuMjczMjkgMTYuMjUgNS43NTAwNCAxNS43MjY3IDUuNzUwMDQgMTUuMDgzM1pNNS43NTAwNCA2LjkxNjY2QzUuNzUwMDQgNi4yNzMyNCA2LjI3MzI5IDUuNzQ5OTkgNi45MTY3MSA1Ljc0OTk5SDguNjY2NzFWNC41ODMzM0g2LjkxNjcxQzUuNjI5ODcgNC41ODMzMyA0LjU4MzM3IDUuNjI5ODMgNC41ODMzNyA2LjkxNjY2VjguNjY2NjZINS43NTAwNFY2LjkxNjY2Wk05LjI1MDA0IDEwLjcwODNDOS4yNTAwNCA5LjkwNDQ5IDkuOTA0NTQgOS4yNDk5OSAxMC43MDg0IDkuMjQ5OTlDMTEuNTEyMiA5LjI0OTk5IDEyLjE2NjcgOS45MDQ0OSAxMi4xNjY3IDEwLjcwODNDMTIuMTY2NyAxMS41MTIyIDExLjUxMjIgMTIuMTY2NyAxMC43MDg0IDEyLjE2NjdDOS45MDQ1NCAxMi4xNjY3IDkuMjUwMDQgMTEuNTEyMiA5LjI1MDA0IDEwLjcwODNaTTEzLjYyNSAxNC41QzEzLjg0OSAxNC41IDE0LjA3MyAxNC40MTQ4IDE0LjI0NCAxNC4yNDM5QzE0LjU4NTIgMTMuOTAyMSAxNC41ODUyIDEzLjM0NzkgMTQuMjQ0IDEzLjAwNjFMMTMuMDcwMyAxMS44MzNDMTMuMjM0MiAxMS40OTA2IDEzLjMzMzQgMTEuMTEyNiAxMy4zMzM0IDEwLjcwODNDMTMuMzMzNCA5LjI2MTA4IDEyLjE1NTYgOC4wODMzMyAxMC43MDg0IDguMDgzMzNDOS4yNjExMiA4LjA4MzMzIDguMDgzMzcgOS4yNjEwOCA4LjA4MzM3IDEwLjcwODNDOC4wODMzNyAxMi4xNTU2IDkuMjYxMTIgMTMuMzMzMyAxMC43MDg0IDEzLjMzMzNDMTEuMTEyNiAxMy4zMzMzIDExLjQ5MDYgMTMuMjM0MiAxMS44MzMgMTMuMDcwMkwxMy4wMDYxIDE0LjI0MzlDMTMuMTc3IDE0LjQxNDggMTMuNDAxIDE0LjUgMTMuNjI1IDE0LjVaIiBmaWxsPSJ3aGl0ZSI+PC9wYXRoPgo8L3N2Zz4=&quot;) 50% 50% / 24px 24px no-repeat rgba(0, 0, 0, 0.4) !important; position: absolute !important; opacity: 1 !important; z-index: 8675309 !important; display: none; cursor: pointer !important; border: none !important; top: 10px; left: 1871px;"></span>
+</body>
+
+</html>
